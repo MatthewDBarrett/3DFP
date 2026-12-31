@@ -1,6 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { Image } from 'astro:assets';
+import reaLogo from '../assets/Logos/rea-logo.png';
+import domainLogo from '../assets/Logos/domain-logo.png';
+import step1Img from '../assets/visuals/step-1-plan.jpg';
+import step2Img from '../assets/visuals/step-2-3d-build.jpg';
+import step3Img from '../assets/visuals/step-3-publish.jpg';
+import channelWebsiteImg from '../assets/visuals/channel-website.jpg';
+import channelBrochureImg from '../assets/visuals/channel-brochure.jpg';
 
 // Live synthetic demo apartment embedded directly in the hero
 const DEMO_TOUR_URL = '/demo/index.html?embed=1';
@@ -209,14 +216,14 @@ const description =
       </div>
 
       <div class="max-w-5xl mx-auto px-6 mt-8 pt-7 border-t border-slate-100 text-center">
-        <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">
+        <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-4">
           One Hosted Link &mdash; Works Everywhere Your Listing Lives
         </p>
-        <div class="flex flex-wrap justify-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-700">
-          <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200">realestate.com.au</span>
-          <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200">Domain.com.au</span>
-          <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200">Your Agency Website</span>
-          <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200">Brochure &amp; Signboard QR Codes</span>
+        <div class="flex flex-wrap items-center justify-center gap-6 sm:gap-8">
+          <Image src={reaLogo} alt="realestate.com.au" class="h-6 sm:h-7 w-auto object-contain" />
+          <Image src={domainLogo} alt="Domain" class="h-5 sm:h-6 w-auto object-contain" />
+          <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Your Agency Website</span>
+          <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700">Brochure &amp; Signboard QR Codes</span>
         </div>
       </div>
     </section>
@@ -346,50 +353,43 @@ const description =
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
-          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7 text-center">
-            <div class="mx-auto mb-5 w-16 h-16 rounded-2xl bg-blue-600/20 border border-blue-500/40 flex items-center justify-center">
-              <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" aria-hidden="true">
-                <rect x="6" y="8" width="36" height="32" rx="3" stroke="#60a5fa" stroke-width="2.5" />
-                <line x1="22" y1="8" x2="22" y2="28" stroke="#60a5fa" stroke-width="2" />
-                <line x1="6" y1="26" x2="17" y2="26" stroke="#60a5fa" stroke-width="2" />
-                <line x1="22" y1="22" x2="34" y2="22" stroke="#60a5fa" stroke-width="2" />
-                <path d="M22 33a6 6 0 0 1 6-6" stroke="#93c5fd" stroke-width="1.8" stroke-dasharray="2 2" />
-              </svg>
+          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-900">
+              <Image src={step1Img} alt="Overhead 2D architectural floor plan ready for 3D conversion" class="w-full h-full object-cover" />
             </div>
-            <p class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-1">Step 1</p>
-            <h3 class="text-xl font-bold mb-2">Send Your 2D Plan</h3>
-            <p class="text-slate-300 text-sm">
-              Upload your PDF, JPG, or PNG plan &mdash; plus optional listing photos to match finishes.
-            </p>
+            <div class="p-6 text-center flex-1">
+              <p class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-1">Step 1</p>
+              <h3 class="text-xl font-bold mb-2">Send Your 2D Plan</h3>
+              <p class="text-slate-300 text-sm">
+                Upload your PDF, JPG, or PNG plan &mdash; plus optional listing photos to match finishes.
+              </p>
+            </div>
           </div>
 
-          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7 text-center">
-            <div class="mx-auto mb-5 w-16 h-16 rounded-2xl bg-blue-600/20 border border-blue-500/40 flex items-center justify-center">
-              <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" aria-hidden="true">
-                <path d="M24 6L41 15.5V32.5L24 42L7 32.5V15.5L24 6Z" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round" />
-                <path d="M24 6V24M24 24L41 15.5M24 24L7 15.5M24 24V42" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round" />
-              </svg>
+          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-900">
+              <Image src={step2Img} alt="Isometric 3D cutaway apartment model with warm oak flooring and contemporary staging" class="w-full h-full object-cover" />
             </div>
-            <p class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-1">Step 2</p>
-            <h3 class="text-xl font-bold mb-2">We Build &amp; Stage in 3D</h3>
-            <p class="text-slate-300 text-sm">
-              Scaled rooms, lighting, clean staging, and photo-matched finishes &mdash; quality-checked room by room.
-            </p>
+            <div class="p-6 text-center flex-1">
+              <p class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-1">Step 2</p>
+              <h3 class="text-xl font-bold mb-2">We Build &amp; Stage in 3D</h3>
+              <p class="text-slate-300 text-sm">
+                Scaled rooms, lighting, clean staging, and photo-matched finishes &mdash; quality-checked room by room.
+              </p>
+            </div>
           </div>
 
-          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7 text-center">
-            <div class="mx-auto mb-5 w-16 h-16 rounded-2xl bg-indigo-500/20 border border-indigo-400/40 flex items-center justify-center">
-              <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" aria-hidden="true">
-                <rect x="8" y="10" width="22" height="28" rx="3" stroke="#a5b4fc" stroke-width="2.5" />
-                <circle cx="19" cy="22" r="4" stroke="#c7d2fe" stroke-width="2" />
-                <path d="M31 18L40 13V35L31 30" stroke="#818cf8" stroke-width="2.5" stroke-linejoin="round" />
-              </svg>
+          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-900">
+              <Image src={step3Img} alt="Smartphone displaying interactive 3D apartment walkthrough" class="w-full h-full object-cover" />
             </div>
-            <p class="text-xs font-bold uppercase tracking-widest text-indigo-300 mb-1">Step 3</p>
-            <h3 class="text-xl font-bold mb-2">Publish Everywhere</h3>
-            <p class="text-slate-300 text-sm">
-              In 48 hours get one hosted link (6 months included), website embed, and print-ready QR code.
-            </p>
+            <div class="p-6 text-center flex-1">
+              <p class="text-xs font-bold uppercase tracking-widest text-indigo-300 mb-1">Step 3</p>
+              <h3 class="text-xl font-bold mb-2">Publish Everywhere</h3>
+              <p class="text-slate-300 text-sm">
+                In 48 hours get one hosted link (6 months included), website embed, and print-ready QR code.
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -404,113 +404,66 @@ const description =
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
-          <!-- 1. realestate.com.au mockup -->
-          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-            <div class="bg-slate-100 p-4 border-b border-slate-200">
-              <svg viewBox="0 0 240 140" class="w-full h-auto rounded-lg shadow-sm" aria-hidden="true">
-                <rect width="240" height="140" rx="8" fill="#ffffff" />
-                <rect width="240" height="18" fill="#e4002b" />
-                <circle cx="14" cy="9" r="3" fill="#ffffff" opacity="0.9" />
-                <rect x="23" y="6.5" width="70" height="5" rx="2.5" fill="#ffffff" opacity="0.85" />
-                <rect x="12" y="28" width="136" height="72" rx="6" fill="#cbd5e1" />
-                <path d="M12 80l36-28 28 22 24-18 48 34v10H12z" fill="#94a3b8" />
-                <rect x="18" y="34" width="44" height="14" rx="4" fill="#0f172a" />
-                <text x="40" y="44" text-anchor="middle" fill="#fff" font-size="8" font-weight="700" font-family="Inter, sans-serif">3D STILL</text>
-                <rect x="156" y="28" width="72" height="33" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5" />
-                <text x="192" y="47" text-anchor="middle" fill="#1d4ed8" font-size="8.5" font-weight="800" font-family="Inter, sans-serif">3D TOUR &#8599;</text>
-                <rect x="156" y="67" width="72" height="33" rx="6" fill="#e2e8f0" />
-                <rect x="12" y="110" width="110" height="8" rx="4" fill="#0f172a" />
-                <rect x="12" y="123" width="72" height="6" rx="3" fill="#94a3b8" />
-                <rect x="166" y="112" width="62" height="16" rx="5" fill="#e4002b" />
-                <text x="197" y="123" text-anchor="middle" fill="#fff" font-size="7.5" font-weight="700" font-family="Inter, sans-serif">Online Tour 1</text>
-              </svg>
+          <!-- 1. realestate.com.au card with official logo -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
+            <div class="bg-white px-4 py-3 border-b border-slate-200 flex items-center justify-between">
+              <Image src={reaLogo} alt="realestate.com.au" class="h-5 w-auto object-contain" />
+              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Listing</span>
             </div>
-            <div class="p-5">
+            <div class="relative aspect-[16/10] w-full overflow-hidden bg-slate-200">
+              {galleryImages[0] && (
+                <Image src={galleryImages[0]} alt="3D still render inside realestate.com.au photo gallery" class="w-full h-full object-cover" />
+              )}
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-md bg-slate-900/85 backdrop-blur-sm text-white text-[10px] font-bold tracking-wide">
+                4K 3D Stills
+              </span>
+              <span class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-md bg-[#E4002B] text-white text-[10px] font-bold shadow">
+                Online Tour 1 &#8599;
+              </span>
+            </div>
+            <div class="p-5 flex-1">
               <h3 class="font-bold text-slate-900 mb-1">realestate.com.au</h3>
               <p class="text-sm text-slate-600">Link goes in <strong>Online Tour 1</strong>; optional 4K stills sit right in the main gallery.</p>
             </div>
           </div>
 
-          <!-- 2. Domain.com.au mockup -->
-          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-            <div class="bg-slate-100 p-4 border-b border-slate-200">
-              <svg viewBox="0 0 240 140" class="w-full h-auto rounded-lg shadow-sm" aria-hidden="true">
-                <rect width="240" height="140" rx="8" fill="#ffffff" />
-                <rect width="240" height="18" fill="#0ea800" />
-                <circle cx="14" cy="9" r="3" fill="#ffffff" opacity="0.9" />
-                <rect x="23" y="6.5" width="52" height="5" rx="2.5" fill="#ffffff" opacity="0.85" />
-                <rect x="12" y="28" width="216" height="72" rx="6" fill="#0f172a" />
-                <path d="M120 42L148 56V78L120 92L92 78V56L120 42Z" stroke="#60a5fa" stroke-width="2.5" fill="#1e3a8a" opacity="0.55" />
-                <path d="M120 42V67M120 67L148 56M120 67L92 56" stroke="#93c5fd" stroke-width="2" />
-                <rect x="16" y="109" width="112" height="8" rx="4" fill="#0f172a" />
-                <rect x="16" y="122" width="76" height="6" rx="3" fill="#94a3b8" />
-                <rect x="152" y="110" width="76" height="18" rx="5" fill="#0ea800" />
-                <text x="190" y="122" text-anchor="middle" fill="#fff" font-size="8" font-weight="800" font-family="Inter, sans-serif">&#9654; Virtual Tour</text>
-              </svg>
+          <!-- 2. Domain.com.au card with official logo -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
+            <div class="bg-white px-4 py-3 border-b border-slate-200 flex items-center justify-between">
+              <Image src={domainLogo} alt="Domain" class="h-4 w-auto object-contain" />
+              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Listing</span>
             </div>
-            <div class="p-5">
+            <div class="relative aspect-[16/10] w-full overflow-hidden bg-slate-200">
+              {galleryImages[1] && (
+                <Image src={galleryImages[1]} alt="3D walkthrough linked from Domain Virtual Tour field" class="w-full h-full object-cover" />
+              )}
+              <span class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-md bg-[#0EA800] text-white text-[10px] font-bold shadow">
+                &#9654; Virtual Tour
+              </span>
+            </div>
+            <div class="p-5 flex-1">
               <h3 class="font-bold text-slate-900 mb-1">Domain.com.au</h3>
               <p class="text-sm text-slate-600">Paste your direct tour link straight into the <strong>Virtual Tour</strong> field.</p>
             </div>
           </div>
 
-          <!-- 3. Agency Website mockup -->
-          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-            <div class="bg-slate-100 p-4 border-b border-slate-200">
-              <svg viewBox="0 0 240 140" class="w-full h-auto rounded-lg shadow-sm" aria-hidden="true">
-                <rect width="240" height="140" rx="8" fill="#ffffff" />
-                <rect width="240" height="18" fill="#1e293b" />
-                <circle cx="12" cy="9" r="2.8" fill="#ef4444" />
-                <circle cx="22" cy="9" r="2.8" fill="#f59e0b" />
-                <circle cx="32" cy="9" r="2.8" fill="#22c55e" />
-                <rect x="48" y="5" width="144" height="8" rx="4" fill="#334155" />
-                <rect x="14" y="28" width="212" height="74" rx="6" fill="#0f172a" />
-                <path d="M120 40L152 54V78L120 92L88 78V54L120 40Z" stroke="#38bdf8" stroke-width="2" fill="#1e293b" />
-                <rect x="22" y="36" width="54" height="14" rx="7" fill="#2563eb" />
-                <text x="49" y="46" text-anchor="middle" fill="#fff" font-size="7" font-weight="700" font-family="Inter, sans-serif">Walkthrough</text>
-                <rect x="150" y="36" width="68" height="14" rx="7" fill="#334155" />
-                <text x="184" y="46" text-anchor="middle" fill="#e2e8f0" font-size="6.8" font-weight="600" font-family="Inter, sans-serif">Furniture: On</text>
-                <rect x="14" y="110" width="90" height="8" rx="4" fill="#0f172a" />
-                <rect x="14" y="123" width="135" height="5" rx="2.5" fill="#cbd5e1" />
-                <rect x="172" y="112" width="54" height="14" rx="4" fill="#e2e8f0" />
-              </svg>
+          <!-- 3. Agency Website studio photo -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100 border-b border-slate-200">
+              <Image src={channelWebsiteImg} alt="Laptop showing 3D walkthrough embedded directly on an agency website" class="w-full h-full object-cover" />
             </div>
-            <div class="p-5">
+            <div class="p-5 flex-1">
               <h3 class="font-bold text-slate-900 mb-1">Your Agency Website</h3>
               <p class="text-sm text-slate-600">Embeds right inside your listing page with a simple copy-paste snippet.</p>
             </div>
           </div>
 
-          <!-- 4. Brochures & QR Codes mockup -->
-          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
-            <div class="bg-slate-100 p-4 border-b border-slate-200">
-              <svg viewBox="0 0 240 140" class="w-full h-auto rounded-lg shadow-sm" aria-hidden="true">
-                <rect width="240" height="140" rx="8" fill="#e2e8f0" />
-                <!-- Printed brochure -->
-                <rect x="20" y="14" width="128" height="112" rx="5" fill="#ffffff" stroke="#cbd5e1" />
-                <rect x="30" y="24" width="108" height="44" rx="4" fill="#cbd5e1" />
-                <rect x="30" y="76" width="56" height="7" rx="3" fill="#0f172a" />
-                <rect x="30" y="88" width="44" height="5" rx="2.5" fill="#94a3b8" />
-                <rect x="30" y="98" width="52" height="5" rx="2.5" fill="#cbd5e1" />
-                <!-- QR block on brochure -->
-                <rect x="94" y="74" width="44" height="44" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" />
-                <rect x="99" y="79" width="11" height="11" fill="#0f172a" />
-                <rect x="102" y="82" width="5" height="5" fill="#fff" />
-                <rect x="122" y="79" width="11" height="11" fill="#0f172a" />
-                <rect x="125" y="82" width="5" height="5" fill="#fff" />
-                <rect x="99" y="102" width="11" height="11" fill="#0f172a" />
-                <rect x="102" y="105" width="5" height="5" fill="#fff" />
-                <rect x="114" y="94" width="6" height="6" fill="#0f172a" />
-                <rect x="123" y="96" width="10" height="6" fill="#0f172a" />
-                <rect x="116" y="105" width="17" height="8" fill="#0f172a" />
-                <!-- Phone scanning -->
-                <rect x="160" y="22" width="60" height="96" rx="10" fill="#0f172a" />
-                <rect x="165" y="30" width="50" height="80" rx="6" fill="#1e3a8a" />
-                <path d="M190 54L206 62V76L190 84L174 76V62L190 54Z" stroke="#93c5fd" stroke-width="2" fill="none" />
-                <text x="190" y="98" text-anchor="middle" fill="#fff" font-size="7" font-weight="700" font-family="Inter, sans-serif">3D TOUR</text>
-              </svg>
+          <!-- 4. Brochures & Signboards QR photo -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
+            <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100 border-b border-slate-200">
+              <Image src={channelBrochureImg} alt="Hand holding smartphone scanning QR code on printed real estate brochure" class="w-full h-full object-cover" />
             </div>
-            <div class="p-5">
+            <div class="p-5 flex-1">
               <h3 class="font-bold text-slate-900 mb-1">Brochures &amp; Signboards</h3>
               <p class="text-sm text-slate-600">Drop the print-ready QR code straight onto flyers, window cards, and boards.</p>
             </div>
