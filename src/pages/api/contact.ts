@@ -35,7 +35,7 @@ export const POST: APIRoute = async ({ request }) => {
     const apiKey = import.meta.env.RESEND_API_KEY;
     if (!apiKey) {
       return jsonResponse(
-        { error: 'Email service is not configured yet. Please email matt@3dfloorplans.com.au directly.' },
+        { error: 'The contact form is temporarily unavailable. Please try again shortly.' },
         500
       );
     }

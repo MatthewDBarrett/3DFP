@@ -2,8 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import { Image } from 'astro:assets';
 
-// Set this to a public, authorised HTTPS walkthrough URL once live (e.g. "https://tours.3dfloorplans.com.au/demo?embed=1")
-const DEMO_TOUR_URL = '';
+// Live synthetic demo apartment embedded directly in the hero
+const DEMO_TOUR_URL = '/demo/index.html?embed=1';
 
 const imageModules = import.meta.glob<{ default: ImageMetadata }>(
   '/src/assets/SampleRenders/*.{jpeg,jpg,png,gif,webp}',
@@ -15,9 +15,9 @@ const galleryImages = Object.entries(imageModules)
 
 const heroPreviewImage = galleryImages[0];
 
-const title = '3D Floor Plans | Interactive 3D Walkthroughs for Sydney Real Estate';
+const title = '3D Floor Plans | Interactive 3D Walkthroughs for Australian Real Estate';
 const description =
-  'Turn any 2D floor plan into a fast, mobile-first interactive 3D walkthrough with a Furnished/Unfurnished toggle. Zero site visits. 48-hour turnaround for Sutherland Shire & Sydney agents.';
+  'Turn any 2D floor plan into a fast, mobile-first interactive 3D walkthrough with photo-matched finishes and a Furnished/Unfurnished toggle. Zero site visits. 48-hour turnaround across Australia.';
 ---
 
 <Layout title={title} description={description}>
@@ -39,7 +39,7 @@ const description =
           "addressCountry": "AU"
         },
         "description": "Mobile-first interactive 3D floorplan walkthroughs and architectural renders built from 2D real estate floor plans with zero on-site visits.",
-        "areaServed": "Sutherland Shire & Greater Sydney, NSW"
+        "areaServed": "Australia"
       }
     </script>
   </Fragment>
@@ -74,10 +74,9 @@ const description =
         <a href="#faq" class="nav-link text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">FAQ</a>
         <a
           href="#contact"
-          data-select-tier="Free Founding Partner Sample ($0 — First Listing)"
-          class="nav-link tier-select-btn bg-slate-900 text-white px-5 py-2 rounded-full text-sm font-semibold text-center hover:bg-slate-800 transition-all"
+          class="nav-link bg-slate-900 text-white px-5 py-2 rounded-full text-sm font-semibold text-center hover:bg-slate-800 transition-all"
         >
-          Free Sample
+          Order Now
         </a>
       </div>
     </div>
@@ -89,7 +88,7 @@ const description =
       <div class="text-center max-w-4xl mx-auto mb-12">
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs sm:text-sm font-semibold mb-6">
           <span class="w-2 h-2 rounded-full bg-blue-600"></span>
-          Sutherland Shire &amp; Greater Sydney &bull; Zero Site Visits
+          Australia-Wide &bull; Zero Site Visits
         </div>
         <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight text-slate-900 leading-[1.05] mb-6">
           Turn any 2D floor plan into an{' '}
@@ -98,15 +97,14 @@ const description =
           </span>
         </h1>
         <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-9 leading-relaxed">
-          Mobile-first, instant-loading 3D tours with a live <strong>Furnished &harr; Unfurnished</strong> toggle and optional 4K carousel stills. Built straight from your existing 2D plan in 48 hours &mdash; no photographer visit or tenant disruption.
+          Mobile-first, instant-loading 3D tours with photo-matched finishes included, a live <strong>Furnished &harr; Unfurnished</strong> toggle, and optional 4K carousel stills. Built straight from your existing 2D plan in 48 hours &mdash; no photographer visit or tenant disruption.
         </p>
         <div class="flex flex-col sm:flex-row justify-center gap-4">
           <a
             href="#contact"
-            data-select-tier="Free Founding Partner Sample ($0 — First Listing)"
-            class="tier-select-btn px-8 py-4 bg-slate-900 text-white rounded-xl font-bold text-lg shadow-xl shadow-slate-200 hover:bg-slate-800 hover:-translate-y-0.5 transition-all text-center"
+            class="px-8 py-4 bg-slate-900 text-white rounded-xl font-bold text-lg shadow-xl shadow-slate-200 hover:bg-slate-800 hover:-translate-y-0.5 transition-all text-center"
           >
-            Claim a Free Sample Listing
+            Order a Walkthrough
           </a>
           <a
             href="#pricing"
@@ -120,14 +118,27 @@ const description =
       <!-- Configurable Live Demo Slot -->
       <div class="max-w-5xl mx-auto rounded-3xl overflow-hidden bg-slate-900 shadow-2xl border border-slate-200/80">
         {DEMO_TOUR_URL ? (
-          <div class="relative w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950">
-            <iframe
-              src={DEMO_TOUR_URL}
-              title="Interactive 3D Floorplan Walkthrough Demo"
-              class="w-full h-full border-0"
-              loading="eager"
-              allow="fullscreen"
-            ></iframe>
+          <div>
+            <div class="relative w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950">
+              <iframe
+                src={DEMO_TOUR_URL}
+                title="Interactive 3D Floorplan Walkthrough Demo"
+                class="w-full h-full border-0"
+                loading="eager"
+                allow="fullscreen"
+              ></iframe>
+            </div>
+            <div class="bg-slate-900 border-t border-slate-800 px-5 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm text-slate-300">
+              <p>Drag to orbit &bull; Click <strong class="text-white">Enter Unit</strong> to walk &bull; Toggle <strong class="text-white">Furniture On/Off</strong></p>
+              <a
+                href="/demo/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-blue-400 hover:text-blue-300 transition-colors shrink-0"
+              >
+                Open Fullscreen Demo &#8599;
+              </a>
+            </div>
           </div>
         ) : (
           <div class="relative aspect-[16/10] sm:aspect-[16/9] overflow-hidden bg-slate-900 group">
@@ -161,15 +172,14 @@ const description =
                   See your own listing as a live 3D walkthrough
                 </h2>
                 <p class="text-slate-200 text-sm sm:text-base mt-2">
-                  Send one active 2D floor plan and we&rsquo;ll build a private, shareable mobile tour link for your team within 48 hours &mdash; free for our first 5 Founding Partner agents.
+                  Send one active 2D floor plan and we&rsquo;ll build a private, shareable mobile tour link for your team within 48 hours.
                 </p>
               </div>
               <a
                 href="#contact"
-                data-select-tier="Free Founding Partner Sample ($0 — First Listing)"
-                class="tier-select-btn shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl font-bold text-sm sm:text-base shadow-lg transition-all"
+                class="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl font-bold text-sm sm:text-base shadow-lg transition-all"
               >
-                Request Live Demo Link
+                Order a Walkthrough
                 <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
@@ -422,24 +432,6 @@ const description =
         </p>
       </div>
 
-      <!-- Founding Partner Banner -->
-      <div class="mb-10 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 p-6 sm:p-8 text-white shadow-lg flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-        <div>
-          <p class="text-xs font-bold uppercase tracking-widest text-blue-100 mb-1">Limited Launch Offer &bull; First 5 Sutherland Shire Agents</p>
-          <h3 class="text-2xl font-black">First 3D Walkthrough Free + 40% Off Your Next 3</h3>
-          <p class="text-blue-50 text-sm sm:text-base mt-1 max-w-2xl">
-            Send one active listing&rsquo;s 2D floor plan and we&rsquo;ll build your first walkthrough free in 48 hours. If you love it, your next 3 listings are 40% off in exchange for a quick testimonial and portfolio permission.
-          </p>
-        </div>
-        <a
-          href="#contact"
-          data-select-tier="Free Founding Partner Sample ($0 — First Listing)"
-          class="tier-select-btn shrink-0 px-6 py-3.5 bg-white text-blue-700 hover:bg-blue-50 rounded-xl font-bold text-sm sm:text-base text-center shadow transition-colors"
-        >
-          Claim Free Listing
-        </a>
-      </div>
-
       <!-- 4 Pricing Tiers -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
         <!-- Tier 1 -->
@@ -453,6 +445,7 @@ const description =
           </div>
           <ul class="space-y-2.5 text-sm text-slate-600 mb-7 flex-1">
             <li>&#10003; Interactive 3D walkthrough</li>
+            <li>&#10003; Photo-matched finishes (from your photos)</li>
             <li>&#10003; Furnished &harr; Unfurnished toggle</li>
             <li>&#10003; 12 months HTTPS hosting</li>
             <li>&#10003; Embed code + QR code PNG</li>
@@ -481,6 +474,7 @@ const description =
           </div>
           <ul class="space-y-2.5 text-sm text-slate-200 mb-7 flex-1">
             <li>&#10003; Interactive 3D walkthrough</li>
+            <li>&#10003; Photo-matched finishes (from your photos)</li>
             <li>&#10003; Furnished &harr; Unfurnished toggle</li>
             <li>&#10003; 12 months HTTPS hosting</li>
             <li>&#10003; Embed code + QR code PNG</li>
@@ -506,6 +500,7 @@ const description =
           </div>
           <ul class="space-y-2.5 text-sm text-slate-600 mb-7 flex-1">
             <li>&#10003; Interactive 3D walkthrough</li>
+            <li>&#10003; Photo-matched finishes (from your photos)</li>
             <li>&#10003; Furnished &harr; Unfurnished toggle</li>
             <li>&#10003; 12 months HTTPS hosting</li>
             <li>&#10003; Embed code + QR code PNG</li>
@@ -531,6 +526,7 @@ const description =
           </div>
           <ul class="space-y-2.5 text-sm text-slate-600 mb-7 flex-1">
             <li>&#10003; Multi-level 3D walkthrough</li>
+            <li>&#10003; Photo-matched finishes (from your photos)</li>
             <li>&#10003; Furnished &harr; Unfurnished toggle</li>
             <li>&#10003; 12 months HTTPS hosting</li>
             <li>&#10003; Embed code + QR code PNG</li>
@@ -547,7 +543,7 @@ const description =
       </div>
 
       <p class="text-xs sm:text-sm text-slate-500 text-center mb-10">
-        Every tier includes 1 minor revision round (e.g. furniture swap or camera angle tweak). Currently not registered for GST &mdash; <strong>no GST applies</strong> to quoted prices.
+        Every tier includes photo-matched finishes (when photos are supplied) and 1 minor revision round (e.g. furniture swap or camera angle tweak). <strong>Not registered for GST</strong> (no GST applies). <strong>Upfront payment required prior to build</strong> for all orders &mdash; VPA-ready ABN invoice supplied.
       </p>
 
       <!-- Add-Ons & Agency Packs -->
@@ -555,13 +551,6 @@ const description =
         <div class="lg:col-span-2 bg-white rounded-3xl border border-slate-200 p-7 sm:p-8">
           <h3 class="text-xl font-bold text-slate-900 mb-5">Optional Add-Ons</h3>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-            <div class="flex items-start justify-between gap-3 p-4 rounded-xl bg-slate-50 border border-slate-100">
-              <div>
-                <p class="font-bold text-slate-900">Photo-Matched Finishes</p>
-                <p class="text-slate-500 text-xs mt-0.5">Match flooring, cabinetry, benchtops &amp; wet-room tiles from listing photos</p>
-              </div>
-              <span class="font-black text-blue-600 shrink-0">+$49</span>
-            </div>
             <div class="flex items-start justify-between gap-3 p-4 rounded-xl bg-slate-50 border border-slate-100">
               <div>
                 <p class="font-bold text-slate-900">High-Res 3D Render Pack</p>
@@ -583,7 +572,7 @@ const description =
               </div>
               <span class="font-black text-blue-600 shrink-0">+$49</span>
             </div>
-            <div class="flex items-start justify-between gap-3 p-4 rounded-xl bg-slate-50 border border-slate-100 sm:col-span-2">
+            <div class="flex items-start justify-between gap-3 p-4 rounded-xl bg-slate-50 border border-slate-100">
               <div>
                 <p class="font-bold text-slate-900">Extended Hosting</p>
                 <p class="text-slate-500 text-xs mt-0.5">Keep your walkthrough URL live beyond the included 12 months</p>
@@ -668,7 +657,7 @@ const description =
             <span class="text-blue-600 text-xl transition-transform group-open:rotate-45">+</span>
           </summary>
           <p class="text-sm text-slate-600 leading-relaxed mt-3">
-            Each listing includes 1 minor revision round (such as a furniture tweak or render angle adjustment). Structural changes caused by an updated floor plan are quoted separately. Repeat agencies can use 7-day VPA-ready invoice terms (currently no GST applies). Clients simply confirm on upload that they hold permission to supply the floor plan and any photos.
+            Each listing includes 1 minor revision round (such as a furniture tweak or render angle adjustment). Structural changes caused by an updated floor plan are quoted separately. Upfront payment is required prior to build for all orders via a VPA-ready ABN invoice (not registered for GST &mdash; no GST applies). Clients simply confirm on upload that they hold permission to supply the floor plan and any photos.
           </p>
         </details>
       </div>
@@ -679,9 +668,9 @@ const description =
       <div class="bg-blue-600 rounded-[2rem] p-8 sm:p-12 text-white shadow-xl">
         <div id="form-container">
           <div class="text-center max-w-2xl mx-auto mb-8">
-            <h2 class="text-3xl sm:text-4xl font-black mb-3">Order a Walkthrough or Claim Your Free Sample</h2>
+            <h2 class="text-3xl sm:text-4xl font-black mb-3">Order a Walkthrough</h2>
             <p class="text-blue-100 text-sm sm:text-base">
-              Upload a 2D floor plan below. We&rsquo;ll confirm scope and deliver within 48 hours (or 24 hours express).
+              Upload a 2D floor plan below. We&rsquo;ll confirm scope, send your upfront ABN invoice, and deliver within 48 hours of payment (or 24 hours express).
             </p>
           </div>
 
@@ -714,9 +703,8 @@ const description =
             <div class="space-y-1.5">
               <label for="tier" class="text-sm font-medium ml-1 text-white">Package / Listing Size *</label>
               <select id="tier" name="tier" required class="w-full px-4 py-3 rounded-xl bg-white/15 border border-white/25 text-white focus:outline-none focus:bg-blue-700">
-                <option class="text-slate-900" value="Free Founding Partner Sample ($0 — First Listing)">Free Founding Partner Sample ($0 &mdash; First Listing)</option>
                 <option class="text-slate-900" value="Tier 1 — Apartment / Unit ($149)">Tier 1 &mdash; Apartment / Unit ($149)</option>
-                <option class="text-slate-900" value="Tier 2 — Townhouse / Duplex ($219)">Tier 2 &mdash; Townhouse / Duplex ($219)</option>
+                <option class="text-slate-900" value="Tier 2 — Townhouse / Duplex ($219)" selected>Tier 2 &mdash; Townhouse / Duplex ($219)</option>
                 <option class="text-slate-900" value="Tier 3 — Standard House ($289)">Tier 3 &mdash; Standard House ($289)</option>
                 <option class="text-slate-900" value="Tier 4 — Prestige / Large Home ($379+)">Tier 4 &mdash; Prestige / Large Home ($379+)</option>
                 <option class="text-slate-900" value="Agency Pack / Photographer Wholesale">Agency Pack / Photographer Wholesale</option>
@@ -725,11 +713,7 @@ const description =
 
             <div class="md:col-span-2 space-y-2 pt-1">
               <span class="text-sm font-medium ml-1 text-white block">Optional Add-Ons</span>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
-                <label class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 cursor-pointer hover:bg-white/15">
-                  <input type="checkbox" name="addons" value="Photo-Matched Finishes (+$49)" class="rounded accent-slate-900" />
-                  <span>Photo-Matched Finishes (+$49)</span>
-                </label>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-sm">
                 <label class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 cursor-pointer hover:bg-white/15">
                   <input type="checkbox" name="addons" value="High-Res 3D Render Pack (+$59)" class="rounded accent-slate-900" />
                   <span>3D Carousel Stills Pack (+$59)</span>
@@ -804,7 +788,7 @@ const description =
 
   <footer class="bg-slate-900 text-slate-400 py-10 px-6 border-t border-slate-800">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
-      <p>&copy; 2026 3DFloorPlans.com.au &mdash; Sutherland Shire, NSW</p>
+      <p>&copy; 2026 3DFloorPlans.com.au</p>
       <div class="flex flex-wrap items-center justify-center gap-4">
         <span class="text-slate-500">100% Australian Owned</span>
         <p class="font-mono text-slate-500">ABN: 40 893 892 472</p>
@@ -942,7 +926,7 @@ const description =
           btn.innerText = 'Send Request';
         }
       } catch {
-        showFormError('Network error while sending your request. Please try again or email matt@3dfloorplans.com.au.');
+        showFormError('Network error while sending your request. Please check your connection and try again.');
         btn.disabled = false;
         btn.innerText = 'Send Request';
       }
