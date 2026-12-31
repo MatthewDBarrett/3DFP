@@ -96,7 +96,7 @@ const description =
           </span>
         </h1>
         <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-9 leading-relaxed">
-          Mobile-first, instant-loading 3D tours with photo-matched finishes included, a live <strong>Furnished &harr; Unfurnished</strong> toggle, and optional 4K carousel stills. Built straight from your existing 2D plan in 48 hours &mdash; no photographer visit or tenant disruption.
+          Fast, mobile-first 3D tours with photo-matched finishes included and a live <strong>Furnished &harr; Unfurnished</strong> toggle. Built from your 2D floor plan in 48 hours &mdash; zero site visits.
         </p>
         <div class="flex flex-col sm:flex-row justify-center gap-4">
           <a
@@ -156,7 +156,7 @@ const description =
                 Furnished &harr; Unfurnished Toggle
               </span>
               <span class="px-3 py-1 rounded-full bg-slate-900/75 backdrop-blur-sm text-white border border-white/20 text-xs font-medium">
-                Mobile-First ~0.4 MB
+                Instant Mobile Load
               </span>
               <span class="px-3 py-1 rounded-full bg-slate-900/75 backdrop-blur-sm text-white border border-white/20 text-xs font-medium">
                 Tap-to-Walk Navigation
@@ -215,7 +215,7 @@ const description =
         <div class="flex flex-wrap justify-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-700">
           <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200">realestate.com.au</span>
           <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200">Domain.com.au</span>
-          <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200">Your Agency Website (iframe)</span>
+          <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200">Your Agency Website</span>
           <span class="px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200">Brochure &amp; Signboard QR Codes</span>
         </div>
       </div>
@@ -241,7 +241,7 @@ const description =
           </div>
           <h3 class="text-lg font-bold text-slate-900 mb-2">Furnished &harr; Unfurnished</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
-            Buyers can switch staging furniture on or off in one tap to judge true room scale &mdash; something fixed 360&deg; camera scans can&rsquo;t do.
+            Switch staging furniture on or off in one tap to judge true room scale.
           </p>
         </div>
 
@@ -253,7 +253,7 @@ const description =
           </div>
           <h3 class="text-lg font-bold text-slate-900 mb-2">Zero Site Visits</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
-            Ideal for tenanted, cluttered, vacant, or pre-market listings. No photographer coordination and zero vendor or tenant disruption.
+            Built remotely &mdash; ideal for tenanted, cluttered, vacant, or pre-market listings.
           </p>
         </div>
 
@@ -265,7 +265,7 @@ const description =
           </div>
           <h3 class="text-lg font-bold text-slate-900 mb-2">Instant Mobile Loading</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
-            Optimised at roughly ~0.4 MB gzipped so tours open smoothly on 4G/5G phones with live lighting, room-by-room navigation, and no app needed.
+            Built for phones &mdash; opens fast on 4G and 5G with live lighting, tap-to-walk rooms, and zero apps to download.
           </p>
         </div>
 
@@ -277,7 +277,7 @@ const description =
           </div>
           <h3 class="text-lg font-bold text-slate-900 mb-2">Carousel-Ready 4K Stills</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
-            Pair your walkthrough link with crisp top-down and perspective 3D stills ready to upload straight into REA &amp; Domain photo galleries.
+            Optional top-down and perspective 3D stills for your main REA &amp; Domain photo galleries.
           </p>
         </div>
       </div>
@@ -345,83 +345,186 @@ const description =
           <h2 class="text-3xl md:text-4xl font-black tracking-tight">From 2D Plan to Live Tour in 3 Steps</h2>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7">
-            <div class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center text-sm font-bold mb-5 shadow-[0_0_20px_rgba(37,99,235,0.45)]">1</div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7 text-center">
+            <div class="mx-auto mb-5 w-16 h-16 rounded-2xl bg-blue-600/20 border border-blue-500/40 flex items-center justify-center">
+              <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" aria-hidden="true">
+                <rect x="6" y="8" width="36" height="32" rx="3" stroke="#60a5fa" stroke-width="2.5" />
+                <line x1="22" y1="8" x2="22" y2="28" stroke="#60a5fa" stroke-width="2" />
+                <line x1="6" y1="26" x2="17" y2="26" stroke="#60a5fa" stroke-width="2" />
+                <line x1="22" y1="22" x2="34" y2="22" stroke="#60a5fa" stroke-width="2" />
+                <path d="M22 33a6 6 0 0 1 6-6" stroke="#93c5fd" stroke-width="1.8" stroke-dasharray="2 2" />
+              </svg>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-1">Step 1</p>
             <h3 class="text-xl font-bold mb-2">Send Your 2D Plan</h3>
-            <p class="text-slate-300 text-sm leading-relaxed">
-              Upload your existing PDF, JPG, or PNG floor plan. Optionally link listing photos so we can match flooring, cabinetry, benchtops, and tiles.
+            <p class="text-slate-300 text-sm">
+              Upload your PDF, JPG, or PNG plan &mdash; plus optional listing photos to match finishes.
             </p>
           </div>
 
-          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7">
-            <div class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center text-sm font-bold mb-5 shadow-[0_0_20px_rgba(37,99,235,0.45)]">2</div>
-            <h3 class="text-xl font-bold mb-2">Build, Light, Stage &amp; QA</h3>
-            <p class="text-slate-300 text-sm leading-relaxed">
-              We construct the 3D space to your plan&rsquo;s scale, add live lighting, shadows, and clean staging, and verify every doorway and room route.
+          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7 text-center">
+            <div class="mx-auto mb-5 w-16 h-16 rounded-2xl bg-blue-600/20 border border-blue-500/40 flex items-center justify-center">
+              <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" aria-hidden="true">
+                <path d="M24 6L41 15.5V32.5L24 42L7 32.5V15.5L24 6Z" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round" />
+                <path d="M24 6V24M24 24L41 15.5M24 24L7 15.5M24 24V42" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-1">Step 2</p>
+            <h3 class="text-xl font-bold mb-2">We Build &amp; Stage in 3D</h3>
+            <p class="text-slate-300 text-sm">
+              Scaled rooms, lighting, clean staging, and photo-matched finishes &mdash; quality-checked room by room.
             </p>
           </div>
 
-          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7">
-            <div class="w-10 h-10 bg-indigo-500 rounded-full flex items-center justify-center text-sm font-bold mb-5 shadow-[0_0_20px_rgba(99,102,241,0.45)]">3</div>
+          <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7 text-center">
+            <div class="mx-auto mb-5 w-16 h-16 rounded-2xl bg-indigo-500/20 border border-indigo-400/40 flex items-center justify-center">
+              <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" aria-hidden="true">
+                <rect x="8" y="10" width="22" height="28" rx="3" stroke="#a5b4fc" stroke-width="2.5" />
+                <circle cx="19" cy="22" r="4" stroke="#c7d2fe" stroke-width="2" />
+                <path d="M31 18L40 13V35L31 30" stroke="#818cf8" stroke-width="2.5" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-widest text-indigo-300 mb-1">Step 3</p>
             <h3 class="text-xl font-bold mb-2">Publish Everywhere</h3>
-            <p class="text-slate-300 text-sm leading-relaxed">
-              Within 48 hours you receive one live HTTPS tour link (we host it for 6 months), copy-paste iframe embed code, print-ready QR code PNG, and optional 4K stills.
+            <p class="text-slate-300 text-sm">
+              In 48 hours get one hosted link (6 months included), website embed, and print-ready QR code.
             </p>
           </div>
         </div>
       </div>
 
-      <!-- Where Agents Use It -->
+      <!-- Visual Channel Showcase: Where Agents Use It -->
       <div>
         <div class="mb-10 border-l-4 border-blue-600 pl-6">
-          <h2 class="text-3xl font-black text-slate-900 tracking-tight uppercase">Where Agents Use It</h2>
-          <p class="text-base sm:text-lg text-slate-500 mt-2 max-w-3xl">
-            We host your interactive model on fast Australian servers for <strong>6 full months</strong> &mdash; no tech setup needed. That one link plugs straight into <strong>realestate.com.au</strong>, <strong>Domain.com.au</strong>, <strong>your agency website</strong>, and <strong>printed brochure QR codes</strong>.
+          <h2 class="text-3xl font-black text-slate-900 tracking-tight uppercase">One Link. Everywhere Your Listing Lives.</h2>
+          <p class="text-base sm:text-lg text-slate-500 mt-2 max-w-2xl">
+            We host your 3D tour for <strong>6 full months</strong>. Share that one link across every portal, page, and brochure.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="bg-white p-6 rounded-2xl border border-slate-200">
-            <h3 class="font-bold text-slate-900 mb-2">Agency Listing Pages</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Embed the full interactive walkthrough directly inside your own property page using our responsive <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded">&lt;iframe&gt;</code> snippet.
-            </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+          <!-- 1. realestate.com.au mockup -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+            <div class="bg-slate-100 p-4 border-b border-slate-200">
+              <svg viewBox="0 0 240 140" class="w-full h-auto rounded-lg shadow-sm" aria-hidden="true">
+                <rect width="240" height="140" rx="8" fill="#ffffff" />
+                <rect width="240" height="18" fill="#e4002b" />
+                <circle cx="14" cy="9" r="3" fill="#ffffff" opacity="0.9" />
+                <rect x="23" y="6.5" width="70" height="5" rx="2.5" fill="#ffffff" opacity="0.85" />
+                <rect x="12" y="28" width="136" height="72" rx="6" fill="#cbd5e1" />
+                <path d="M12 80l36-28 28 22 24-18 48 34v10H12z" fill="#94a3b8" />
+                <rect x="18" y="34" width="44" height="14" rx="4" fill="#0f172a" />
+                <text x="40" y="44" text-anchor="middle" fill="#fff" font-size="8" font-weight="700" font-family="Inter, sans-serif">3D STILL</text>
+                <rect x="156" y="28" width="72" height="33" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5" />
+                <text x="192" y="47" text-anchor="middle" fill="#1d4ed8" font-size="8.5" font-weight="800" font-family="Inter, sans-serif">3D TOUR &#8599;</text>
+                <rect x="156" y="67" width="72" height="33" rx="6" fill="#e2e8f0" />
+                <rect x="12" y="110" width="110" height="8" rx="4" fill="#0f172a" />
+                <rect x="12" y="123" width="72" height="6" rx="3" fill="#94a3b8" />
+                <rect x="166" y="112" width="62" height="16" rx="5" fill="#e4002b" />
+                <text x="197" y="123" text-anchor="middle" fill="#fff" font-size="7.5" font-weight="700" font-family="Inter, sans-serif">Online Tour 1</text>
+              </svg>
+            </div>
+            <div class="p-5">
+              <h3 class="font-bold text-slate-900 mb-1">realestate.com.au</h3>
+              <p class="text-sm text-slate-600">Link goes in <strong>Online Tour 1</strong>; optional 4K stills sit right in the main gallery.</p>
+            </div>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200">
-            <h3 class="font-bold text-slate-900 mb-2">Domain.com.au</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Paste your direct HTTPS walkthrough link straight into the <strong>Virtual Tour</strong> field (via Domain Agent Admin or your CRM).
-            </p>
+          <!-- 2. Domain.com.au mockup -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+            <div class="bg-slate-100 p-4 border-b border-slate-200">
+              <svg viewBox="0 0 240 140" class="w-full h-auto rounded-lg shadow-sm" aria-hidden="true">
+                <rect width="240" height="140" rx="8" fill="#ffffff" />
+                <rect width="240" height="18" fill="#0ea800" />
+                <circle cx="14" cy="9" r="3" fill="#ffffff" opacity="0.9" />
+                <rect x="23" y="6.5" width="52" height="5" rx="2.5" fill="#ffffff" opacity="0.85" />
+                <rect x="12" y="28" width="216" height="72" rx="6" fill="#0f172a" />
+                <path d="M120 42L148 56V78L120 92L92 78V56L120 42Z" stroke="#60a5fa" stroke-width="2.5" fill="#1e3a8a" opacity="0.55" />
+                <path d="M120 42V67M120 67L148 56M120 67L92 56" stroke="#93c5fd" stroke-width="2" />
+                <rect x="16" y="109" width="112" height="8" rx="4" fill="#0f172a" />
+                <rect x="16" y="122" width="76" height="6" rx="3" fill="#94a3b8" />
+                <rect x="152" y="110" width="76" height="18" rx="5" fill="#0ea800" />
+                <text x="190" y="122" text-anchor="middle" fill="#fff" font-size="8" font-weight="800" font-family="Inter, sans-serif">&#9654; Virtual Tour</text>
+              </svg>
+            </div>
+            <div class="p-5">
+              <h3 class="font-bold text-slate-900 mb-1">Domain.com.au</h3>
+              <p class="text-sm text-slate-600">Paste your direct tour link straight into the <strong>Virtual Tour</strong> field.</p>
+            </div>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200">
-            <h3 class="font-bold text-slate-900 mb-2">realestate.com.au (REA)</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              REA only auto-embeds whitelisted 3D vendors in the main carousel. Add your tour link under <strong>Online Tour 1</strong> and place our optional <strong>4K 3D stills</strong> right inside the main photo gallery.
-            </p>
+          <!-- 3. Agency Website mockup -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+            <div class="bg-slate-100 p-4 border-b border-slate-200">
+              <svg viewBox="0 0 240 140" class="w-full h-auto rounded-lg shadow-sm" aria-hidden="true">
+                <rect width="240" height="140" rx="8" fill="#ffffff" />
+                <rect width="240" height="18" fill="#1e293b" />
+                <circle cx="12" cy="9" r="2.8" fill="#ef4444" />
+                <circle cx="22" cy="9" r="2.8" fill="#f59e0b" />
+                <circle cx="32" cy="9" r="2.8" fill="#22c55e" />
+                <rect x="48" y="5" width="144" height="8" rx="4" fill="#334155" />
+                <rect x="14" y="28" width="212" height="74" rx="6" fill="#0f172a" />
+                <path d="M120 40L152 54V78L120 92L88 78V54L120 40Z" stroke="#38bdf8" stroke-width="2" fill="#1e293b" />
+                <rect x="22" y="36" width="54" height="14" rx="7" fill="#2563eb" />
+                <text x="49" y="46" text-anchor="middle" fill="#fff" font-size="7" font-weight="700" font-family="Inter, sans-serif">Walkthrough</text>
+                <rect x="150" y="36" width="68" height="14" rx="7" fill="#334155" />
+                <text x="184" y="46" text-anchor="middle" fill="#e2e8f0" font-size="6.8" font-weight="600" font-family="Inter, sans-serif">Furniture: On</text>
+                <rect x="14" y="110" width="90" height="8" rx="4" fill="#0f172a" />
+                <rect x="14" y="123" width="135" height="5" rx="2.5" fill="#cbd5e1" />
+                <rect x="172" y="112" width="54" height="14" rx="4" fill="#e2e8f0" />
+              </svg>
+            </div>
+            <div class="p-5">
+              <h3 class="font-bold text-slate-900 mb-1">Your Agency Website</h3>
+              <p class="text-sm text-slate-600">Embeds right inside your listing page with a simple copy-paste snippet.</p>
+            </div>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200">
-            <h3 class="font-bold text-slate-900 mb-2">Open-Home Brochures &amp; QR Codes</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Drop the included QR code PNG onto printed brochures, window cards, and signboards so buyers explore layouts on their phone before or after inspection.
-            </p>
+          <!-- 4. Brochures & QR Codes mockup -->
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+            <div class="bg-slate-100 p-4 border-b border-slate-200">
+              <svg viewBox="0 0 240 140" class="w-full h-auto rounded-lg shadow-sm" aria-hidden="true">
+                <rect width="240" height="140" rx="8" fill="#e2e8f0" />
+                <!-- Printed brochure -->
+                <rect x="20" y="14" width="128" height="112" rx="5" fill="#ffffff" stroke="#cbd5e1" />
+                <rect x="30" y="24" width="108" height="44" rx="4" fill="#cbd5e1" />
+                <rect x="30" y="76" width="56" height="7" rx="3" fill="#0f172a" />
+                <rect x="30" y="88" width="44" height="5" rx="2.5" fill="#94a3b8" />
+                <rect x="30" y="98" width="52" height="5" rx="2.5" fill="#cbd5e1" />
+                <!-- QR block on brochure -->
+                <rect x="94" y="74" width="44" height="44" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" />
+                <rect x="99" y="79" width="11" height="11" fill="#0f172a" />
+                <rect x="102" y="82" width="5" height="5" fill="#fff" />
+                <rect x="122" y="79" width="11" height="11" fill="#0f172a" />
+                <rect x="125" y="82" width="5" height="5" fill="#fff" />
+                <rect x="99" y="102" width="11" height="11" fill="#0f172a" />
+                <rect x="102" y="105" width="5" height="5" fill="#fff" />
+                <rect x="114" y="94" width="6" height="6" fill="#0f172a" />
+                <rect x="123" y="96" width="10" height="6" fill="#0f172a" />
+                <rect x="116" y="105" width="17" height="8" fill="#0f172a" />
+                <!-- Phone scanning -->
+                <rect x="160" y="22" width="60" height="96" rx="10" fill="#0f172a" />
+                <rect x="165" y="30" width="50" height="80" rx="6" fill="#1e3a8a" />
+                <path d="M190 54L206 62V76L190 84L174 76V62L190 54Z" stroke="#93c5fd" stroke-width="2" fill="none" />
+                <text x="190" y="98" text-anchor="middle" fill="#fff" font-size="7" font-weight="700" font-family="Inter, sans-serif">3D TOUR</text>
+              </svg>
+            </div>
+            <div class="p-5">
+              <h3 class="font-bold text-slate-900 mb-1">Brochures &amp; Signboards</h3>
+              <p class="text-sm text-slate-600">Drop the print-ready QR code straight onto flyers, window cards, and boards.</p>
+            </div>
           </div>
+        </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200">
-            <h3 class="font-bold text-slate-900 mb-2">Appraisal Presentations</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Show vendors a modern, affordable VPA-ready 3D walkthrough option on your iPad to stand out at listing pitches without blowing out their marketing budget.
-            </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-slate-100/80 border border-slate-200 rounded-xl px-5 py-4 flex items-center gap-3.5 text-sm">
+            <span class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center shrink-0 text-blue-600 font-bold">&#9733;</span>
+            <p class="text-slate-700"><strong class="text-slate-900">Appraisal Presentations:</strong> Show a live tour on your iPad to win listings without blowing out vendor budgets.</p>
           </div>
-
-          <div class="bg-white p-6 rounded-2xl border border-slate-200">
-            <h3 class="font-bold text-slate-900 mb-2">SMS &amp; Email Buyer Follow-Up</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              Send a short shareable link after Saturday opens so prospective buyers can double-check room flow and toggle furniture off from their couch.
-            </p>
+          <div class="bg-slate-100/80 border border-slate-200 rounded-xl px-5 py-4 flex items-center gap-3.5 text-sm">
+            <span class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center shrink-0 text-blue-600 font-bold">&#9993;</span>
+            <p class="text-slate-700"><strong class="text-slate-900">SMS &amp; Email Follow-Ups:</strong> Send buyers the short link after open homes so they can re-explore rooms at home.</p>
           </div>
         </div>
       </div>
@@ -445,56 +548,56 @@ const description =
 
       <!-- 2 Flat Pricing Cards -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-8">
-        <!-- Single-Level -->
-        <div class="bg-white rounded-3xl border-2 border-slate-200 p-8 sm:p-9 flex flex-col shadow-sm hover:shadow-lg transition-shadow">
-          <p class="text-xs font-bold uppercase tracking-widest text-blue-600 mb-2">Flat Rate</p>
-          <h3 class="text-2xl font-black text-slate-900">Single-Level Property</h3>
-          <p class="text-sm text-slate-500 mt-1 mb-6">Apartments, units, villas &amp; single-storey homes</p>
+        <!-- Single-Level (Highlighted / Most Popular) -->
+        <div class="bg-slate-900 text-white rounded-3xl border-2 border-blue-500 p-8 sm:p-9 flex flex-col shadow-xl relative">
+          <span class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-blue-600 text-white text-xs font-bold uppercase tracking-wider shadow">
+            Most Popular
+          </span>
+          <p class="text-xs font-bold uppercase tracking-widest text-blue-300 mb-2">Flat Rate</p>
+          <h3 class="text-2xl font-black">Single-Level Property</h3>
+          <p class="text-sm text-slate-300 mt-1 mb-6">Apartments, units, villas &amp; single-storey homes</p>
           <div class="mb-7">
-            <span class="text-5xl font-black text-slate-900">$199</span>
-            <span class="text-sm font-semibold text-slate-500 ml-1">AUD</span>
+            <span class="text-5xl font-black">$199</span>
+            <span class="text-sm font-semibold text-slate-300 ml-1">AUD</span>
           </div>
-          <ul class="space-y-3 text-sm text-slate-700 mb-8 flex-1">
+          <ul class="space-y-3 text-sm text-slate-200 mb-8 flex-1">
             <li>&#10003; Interactive 3D walkthrough (mobile-first)</li>
             <li>&#10003; <strong>Photo-matched finishes</strong> (from your photos)</li>
             <li>&#10003; Live Furnished &harr; Unfurnished toggle</li>
-            <li>&#10003; <strong>6 months full-campaign HTTPS hosting</strong></li>
-            <li>&#10003; Agency iframe embed + brochure QR code PNG</li>
+            <li>&#10003; <strong>6 months campaign hosting included</strong></li>
+            <li>&#10003; Website embed + brochure QR code PNG</li>
             <li>&#10003; 48-hour delivery &amp; 1 minor revision round</li>
           </ul>
           <a
             href="#contact"
             data-select-tier="Single-Level Property ($199)"
-            class="tier-select-btn w-full py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm text-center transition-colors"
+            class="tier-select-btn w-full py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm text-center transition-colors"
           >
             Order Single-Level &mdash; $199
           </a>
         </div>
 
         <!-- Multi-Level / Large -->
-        <div class="bg-slate-900 text-white rounded-3xl border-2 border-blue-500 p-8 sm:p-9 flex flex-col shadow-xl relative">
-          <span class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-blue-600 text-white text-xs font-bold uppercase tracking-wider shadow">
-            Larger Homes
-          </span>
-          <p class="text-xs font-bold uppercase tracking-widest text-blue-300 mb-2">Flat Rate</p>
-          <h3 class="text-2xl font-black">Multi-Level / Large Home</h3>
-          <p class="text-sm text-slate-300 mt-1 mb-6">2+ levels or 5+ bedrooms (custom quote for 3+ level estates)</p>
+        <div class="bg-white rounded-3xl border-2 border-slate-200 p-8 sm:p-9 flex flex-col shadow-sm hover:shadow-lg transition-shadow">
+          <p class="text-xs font-bold uppercase tracking-widest text-blue-600 mb-2">Flat Rate</p>
+          <h3 class="text-2xl font-black text-slate-900">Multi-Level / Large Home</h3>
+          <p class="text-sm text-slate-500 mt-1 mb-6">2+ levels or 5+ bedrooms (custom quote for 3+ level estates)</p>
           <div class="mb-7">
-            <span class="text-5xl font-black">$299</span>
-            <span class="text-sm font-semibold text-slate-300 ml-1">AUD</span>
+            <span class="text-5xl font-black text-slate-900">$299</span>
+            <span class="text-sm font-semibold text-slate-500 ml-1">AUD</span>
           </div>
-          <ul class="space-y-3 text-sm text-slate-200 mb-8 flex-1">
+          <ul class="space-y-3 text-sm text-slate-700 mb-8 flex-1">
             <li>&#10003; Multi-level interactive 3D walkthrough</li>
             <li>&#10003; <strong>Photo-matched finishes</strong> (from your photos)</li>
             <li>&#10003; Live Furnished &harr; Unfurnished toggle</li>
-            <li>&#10003; <strong>6 months full-campaign HTTPS hosting</strong></li>
-            <li>&#10003; Agency iframe embed + brochure QR code PNG</li>
+            <li>&#10003; <strong>6 months campaign hosting included</strong></li>
+            <li>&#10003; Website embed + brochure QR code PNG</li>
             <li>&#10003; 48-hour delivery &amp; 1 minor revision round</li>
           </ul>
           <a
             href="#contact"
             data-select-tier="Multi-Level / Large Home ($299)"
-            class="tier-select-btn w-full py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm text-center transition-colors"
+            class="tier-select-btn w-full py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm text-center transition-colors"
           >
             Order Multi-Level &mdash; $299
           </a>
@@ -576,7 +679,7 @@ const description =
             <span class="text-blue-600 text-xl transition-transform group-open:rotate-45">+</span>
           </summary>
           <p class="text-sm text-slate-600 leading-relaxed mt-3">
-            Yes &mdash; we host every walkthrough on fast Australian servers for <strong>6 full months</strong> (auto-expiring after the campaign; $29 per extra 6 months if needed). Neither portal hosts 3D tour files themselves &mdash; you just paste our single HTTPS link into <strong>Domain.com.au</strong> (<em>Virtual Tour</em>) and <strong>realestate.com.au</strong> (<em>Online Tour 1</em>), drop our <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded">&lt;iframe&gt;</code> snippet onto your agency website, and print the included QR code PNG on brochures and signboards. Adding our <strong>4K 3D Render Pack (+$59)</strong> also gives you carousel-ready stills for the main REA photo gallery.
+            Yes. We host your walkthrough for <strong>6 months</strong> ($29 per extra 6 months if needed). Neither portal hosts 3D tours themselves &mdash; just paste our link into <strong>Domain.com.au</strong> (<em>Virtual Tour</em>) and <strong>realestate.com.au</strong> (<em>Online Tour 1</em>), drop the simple embed onto your website, and print the included QR code on brochures. Add our <strong>4K 3D Render Pack (+$59)</strong> for stills inside the main REA photo gallery.
           </p>
         </details>
 
